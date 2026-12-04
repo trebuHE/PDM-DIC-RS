@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "ATmega 328P RC DIC")
-		(date "2026-11-19")
-		(rev "1.0")
+		(date "2026-11-24")
+		(rev "1.1")
 		(company "Hubert Mucha, Politechnika Gdańska")
 	)
 	(layers
@@ -169,7 +169,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -327,7 +327,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -576,7 +576,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -866,7 +866,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -1024,7 +1024,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -1273,7 +1273,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -1434,7 +1434,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -1550,7 +1550,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -1772,7 +1772,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -1930,7 +1930,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -2088,7 +2088,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -2246,7 +2246,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -2404,7 +2404,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -2653,7 +2653,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -2905,7 +2905,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -3063,7 +3063,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -3221,7 +3221,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -3443,7 +3443,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -3601,7 +3601,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -3759,7 +3759,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -3918,7 +3918,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -4034,7 +4034,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -4518,7 +4518,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -4767,7 +4767,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -4925,7 +4925,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -5084,7 +5084,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -5200,7 +5200,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -5449,7 +5449,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -5607,7 +5607,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -6166,7 +6166,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -6325,7 +6325,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -6442,7 +6442,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -6796,7 +6796,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -7045,7 +7045,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -7294,7 +7294,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -7452,7 +7452,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -7610,7 +7610,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -7768,7 +7768,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -8017,7 +8017,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -8266,7 +8266,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -8424,7 +8424,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -8675,7 +8675,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -8887,7 +8887,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -9045,7 +9045,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -9294,7 +9294,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -9518,7 +9518,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -9898,7 +9898,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -10150,7 +10150,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -10592,7 +10592,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -10855,7 +10855,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -11217,7 +11217,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -11469,7 +11469,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -11627,7 +11627,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -11879,7 +11879,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -12037,7 +12037,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -12195,7 +12195,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -12353,7 +12353,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -12511,7 +12511,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.2)
 				)
 			)
 		)
@@ -12832,14 +12832,14 @@
 		(layer "Edge.Cuts")
 		(uuid "517a8137-3730-489c-83b5-f4054c28ceb5")
 	)
-	(gr_text "ATmega 328p DIC\nHubert Mucha\n11/26 rev. 1"
+	(gr_text "ATmega 328p DIC\nHubert Mucha\n11/26 rev. 1.1"
 		(at 122.428 53.34 0)
 		(layer "F.SilkS")
 		(uuid "9fc3706b-2970-4d10-94b0-a9553494d099")
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
+				(thickness 0.2)
 			)
 			(justify left bottom)
 		)
@@ -13016,6 +13016,18 @@
 		(at 131.572 98.806 0)
 		(layer "F.SilkS" knockout)
 		(uuid "6ebc4543-47ac-40d7-80fd-ba667e3093e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "power"
+		(at 135.128 58.674 0)
+		(layer "F.SilkS" knockout)
+		(uuid "e3d2073b-bc14-4bb4-bb31-3b9083130a56")
 		(effects
 			(font
 				(size 1 1)
@@ -17439,7 +17451,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -17470,7 +17481,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -17501,7 +17511,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -17532,7 +17541,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -17563,7 +17571,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -17594,7 +17601,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -17625,7 +17631,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -19238,9 +19243,9 @@
 				(xy 93.622103 77.986658) (xy 93.622106 77.986667) (xy 93.689983 78.15054) (xy 93.68999 78.150553)
 				(xy 93.788535 78.298034) (xy 93.788538 78.298038) (xy 93.913961 78.423461) (xy 93.913965 78.423464)
 				(xy 94.061449 78.522011) (xy 94.061451 78.522011) (xy 94.061453 78.522013) (xy 94.19654 78.577967)
-				(xy 94.236769 78.604847) (xy 95.157711 79.525789) (xy 95.217585 79.585663) (xy 95.269212 79.63729)
-				(xy 95.400314 79.72489) (xy 95.400327 79.724897) (xy 95.532867 79.779796) (xy 95.546003 79.785237)
-				(xy 95.700653 79.815999) (xy 95.700656 79.816) (xy 95.700658 79.816) (xy 96.41127 79.816) (xy 96.478309 79.835685)
+				(xy 94.236769 78.604847) (xy 95.269207 79.637286) (xy 95.269211 79.637289) (xy 95.400314 79.72489)
+				(xy 95.400327 79.724897) (xy 95.532867 79.779796) (xy 95.546003 79.785237) (xy 95.700653 79.815999)
+				(xy 95.700656 79.816) (xy 95.700658 79.816) (xy 95.858343 79.816) (xy 96.41127 79.816) (xy 96.478309 79.835685)
 				(xy 96.498951 79.852319) (xy 96.500635 79.854003) (xy 96.53412 79.915326) (xy 96.529136 79.985018)
 				(xy 96.52 79.999233) (xy 96.52 81.367098) (xy 96.500315 81.434137) (xy 96.447511 81.479892) (xy 96.378353 81.489836)
 				(xy 96.327111 81.470201) (xy 96.320127 81.465535) (xy 96.201744 81.416499) (xy 96.201738 81.416497)
@@ -23005,7 +23010,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -23036,7 +23040,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon
@@ -23067,7 +23070,6 @@
 		(fill
 			(thermal_gap 0.5)
 			(thermal_bridge_width 0.5)
-			(smoothing fillet)
 			(island_removal_mode 0)
 		)
 		(polygon

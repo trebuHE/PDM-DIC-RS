@@ -94,22 +94,6 @@
           ""
         ],
         [
-          "solder_mask_bridge|143303000|70610000|2d01db82-7fc0-4cd3-9191-9a66647527be|06df5f36-4826-4450-b6b9-efbdaf826b3a",
-          ""
-        ],
-        [
-          "solder_mask_bridge|143303000|70610000|2d01db82-7fc0-4cd3-9191-9a66647527be|f8e921bb-a449-4b7c-95cd-3038db4be5e7",
-          ""
-        ],
-        [
-          "solder_mask_bridge|143303000|76710000|f55737fe-1c67-4306-901e-80660ccace15|379a0ce4-b159-4605-91ed-716c5a66cdd1",
-          ""
-        ],
-        [
-          "solder_mask_bridge|143303000|76710000|f55737fe-1c67-4306-901e-80660ccace15|bb9f8c3d-d2fe-48c5-82c9-b5360779ee9c",
-          ""
-        ],
-        [
           "starved_thermal|101346000|76983500|89687ddf-5d16-4654-8fb3-b54199f91ec0|7a6dd628-05c5-49ff-b6c4-aea2f27a72b2|F.Cu",
           ""
         ],
